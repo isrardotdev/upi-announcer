@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="top">
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="UPI Announcer (SMS mode)"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:paddingBottom="12dp" />
+
+    <TextView
+        android:id="@+id/helpText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Give SMS permission.\n2. Enter bank sender ID (like ID-CANARABANK-DS).\n3. Save.\n4. When an SMS from that sender says money credited, phone will speak the amount."
+        android:textSize="15sp"
+        android:paddingBottom="20dp" />
+
+    <EditText
+        android:id="@+id/senderInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Bank SMS sender ID (e.g. ID-CANARABANK-DS)"
+        android:padding="12dp"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnSaveSender"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Sender ID"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnRequestPerms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grant SMS Permission"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnTestSpeak"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Voice"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>
